@@ -1,0 +1,24 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: larger;
+} 
+
+ #cabecalho {
+    color: rgb(70, 135, 5);
+}
+
+.titulo{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#rodape{
+    background-color: rgb(70, 135, 5);
+   
+}
+
+.feito-por{
+    text-align: center;
+    color: antiquewhite;
+
+}
